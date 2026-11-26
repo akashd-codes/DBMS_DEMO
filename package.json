@@ -1,0 +1,14 @@
+
+{
+  "name": "smart-eco-parking",
+  "version": "1.0.0",
+  "description": "Smart Eco-Friendly Parking Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.0.0"
+  }
+}

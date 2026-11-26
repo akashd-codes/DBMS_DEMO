@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Eco Parking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Eco-Friendly Parking System</h1>
+    <p>Simple Parking Database Demonstration</p>
+</header>
+
+<nav>
+    <button onclick="showForm('users')">Users</button>
+    <button onclick="showForm('booking')">Booking</button>
+    <button onclick="showForm('eco_metrics')">Eco Metrics</button>
+    <button onclick="showForm('parking_slots')">Parking Slots</button>
+</nav>
+
+<main>
+    <h2 id="formTitle">Users</h2>
+
+    <form id="dataForm">
+        <div id="formFields"></div>
+        <button type="submit">Save Record</button>
+    </form>
+
+    <h2>Saved Records</h2>
+    <div id="records"></div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
